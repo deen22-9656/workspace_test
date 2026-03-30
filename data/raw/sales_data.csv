@@ -1,0 +1,13 @@
+order_id,customer_id,customer_name,order_date,product_id,product_category,quantity,unit_price,discount_rate,region
+1001,C001,Alice Johnson,2024-01-15,P001,Electronics,2,299.99,0.10,North
+1002,C002,Bob Smith,2024-01-16,P002,Clothing,5,49.99,0.05,South
+1003,C003,Carol White,2024-01-17,P003,Electronics,1,599.99,0.15,East
+1004,C001,Alice Johnson,2024-01-18,P004,Home & Garden,3,89.99,0.00,North
+1005,C004,David Brown,2024-01-19,P001,Electronics,2,299.99,0.20,West
+1006,C002,Bob Smith,2024-01-20,P005,Clothing,10,24.99,0.10,South
+1007,C005,Eve Davis,2024-01-20,P003,Electronics,1,599.99,0.05,East
+1008,C003,Carol White,2024-01-21,P006,Books,4,14.99,0.00,East
+1009,C001,Alice Johnson,2024-01-22,P002,Clothing,2,49.99,0.10,North
+1010,C006,Frank Miller,2024-01-23,P001,Electronics,3,299.99,0.15,North
+1011,C007,Grace Lee,2024-01-24,,Home & Garden,2,34.99,0.05,South
+1012,C008,Henry Wilson,2024-01-25,P007,Books,,12.99,0.00,East
